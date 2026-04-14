@@ -1,0 +1,26 @@
+h1 {
+    text-align: center
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    width: 50px;
+    height: 50px;
+    border-style: hidden;
+}
+
+td:nth-child(odd) {
+    background-color: black
+}
+
+th {
+    background-color: red;
+    padding: 5px;
+    border-collapse: collapse
+}
